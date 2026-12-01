@@ -102,12 +102,12 @@ else:
     st.header("⚖️ The Financial Trap")
 
     c1, c2 = st.columns(2)
-    c1.metric("Market Quote", f"${market_price:.2f}")
+    c1.metric("Market Quote", f"${market_price:.3f}")
     c2.metric("Market - Fair Value", f"${difference:.4f}")
 
-    if difference > 0.000001:
+    if difference > 0.0005:
         st.warning("The option is OVERPRICED in this model.")
-    elif difference < -0.000001:
+    elif difference < -0.0005:
         st.info("The option is UNDERPRICED in this model.")
     else:
         st.success("The option is FAIRLY PRICED in this model.")
