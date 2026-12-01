@@ -58,7 +58,11 @@ d = st.sidebar.number_input("Down Factor (d)", value=0.90, min_value=0.01)
 r = st.sidebar.number_input("Risk-free Rate (r)", value=0.12)
 T = st.sidebar.number_input("Time (years)", value=0.25, min_value=0.01)
 market_price = st.sidebar.number_input(
-    "Market Quote ($)", value=0.90, min_value=0.0
+    "Market Quote ($)",
+    value=0.900,
+    min_value=0.0,
+    step=0.001,
+    format="%.3f"
 )
 
 # ---------- CALCULATIONS ----------
